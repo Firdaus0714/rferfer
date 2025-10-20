@@ -62,7 +62,7 @@
     "@lingual/i18n-check": "^0.8.4",
     "@next/bundle-analyzer": "^15.3.5",
     "@next/eslint-plugin-next": "^15.3.5",
-    "@playwright/test": "^1.53.2",
+    "@playwright/test": "^1.56.1",
     "@spotlightjs/spotlight": "^3.0.1",
     "@storybook/addon-a11y": "^9.0.15",
     "@storybook/addon-docs": "^9.0.15",
